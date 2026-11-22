@@ -24,8 +24,8 @@
     "text": "Margin debt has roughly doubled since ChatGPT, reaching 41% of dot-com peak intensity. The pattern of rising leverage mirrors the late-1990s acceleration phase, suggesting investors are increasingly confident or complacent. Keep in mind that regulatory changes and circuit breakers since 2000 may prevent debt from reaching comparable extremes."
   },
   "market_concentration": {
-    "hash": "992cad6df336",
-    "text": "AI market concentration is rising steeply but remains well below dot-com extremes, suggesting earlier bubble stages. The compression ratio implies a faster timeline, but concentration alone cannot predict peaks, only describe current structure."
+    "hash": "60b33ae81d15",
+    "text": "AI concentration is rising like dot-com did, but only about a third as intense so far. If the pattern holds and time compresses slightly, the market could peak in mid-2027.\n\nCaveat: concentration dynamics differ fundamentally between sectors, so trajectory matching may not persist."
   },
   "monetary": {
     "hash": "cd0600c8b90e",
@@ -56,8 +56,8 @@
     "text": "Speculative fervor in AI is building at a pace slightly faster than the dot-com run-up, currently at about one-third the intensity seen at that market's peak. The caveat: past compression ratios offer no guarantee about when or whether AI speculation will actually peak."
   },
   "tech_leadership": {
-    "hash": "5f7ab24fa4e3",
-    "text": "Tech leadership concentration has risen sharply since ChatGPT, tracking the dot-com pattern at a compressed pace. The analogy suggests a potential peak around late 2026, though this assumes structural similarities that may not hold. Caveat: the metric measures leadership only, not whether the underlying AI investments prove economically valuable."
+    "hash": "f5e9609e4911",
+    "text": "Tech leadership sentiment has climbed 1.2x since ChatGPT but remains well below dot-com peaks, suggesting AI enthusiasm still has room to intensify if the pattern holds. The analogy places current conditions roughly 140 days before the dot-com peak, compressed in time. Caveat: sentiment metrics are subjective and AI's actual economic fundamentals differ substantially from late-90s internet stocks."
   },
   "tech_orders": {
     "hash": "d402aa578385",
@@ -72,7 +72,7 @@
     "text": "Market valuations show AI stocks climbing at a pace similar to dot-com during its acceleration phase, suggesting the current enthusiasm could sustain further gains before any correction. The caveat: valuation multiples alone don't account for actual earnings growth, which differs significantly between the two eras."
   },
   "yield_curve": {
-    "hash": "e7c751c5795a",
-    "text": "The yield curve shows no signs of mimicking the dot-com era's inversion pattern that preceded the crash. The spread remains stable rather than tightening toward distress levels, suggesting different economic conditions between the two periods. Caveat: yield curve dynamics depend heavily on Federal Reserve policy, which operates under entirely different frameworks and constraints than it did in 2000."
+    "hash": "3d2b31b61471",
+    "text": "The yield curve shows no signs of mimicking the dot-com era's inversion pattern that preceded the crash. Unlike the sharp compression seen before 2000, the current spread remains stable and shows no tendency to narrow. Caveat: yield curve behavior depends heavily on Federal Reserve policy, which operates under completely different frameworks now than in 2000."
   }
 }
