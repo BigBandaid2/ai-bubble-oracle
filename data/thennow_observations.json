@@ -72,7 +72,7 @@
     "text": "Market valuations show AI stocks climbing at a pace similar to dot-com during its acceleration phase, suggesting the current enthusiasm could sustain further gains before any correction. The caveat: valuation multiples alone don't account for actual earnings growth, which differs significantly between the two eras."
   },
   "yield_curve": {
-    "hash": "3d2b31b61471",
-    "text": "The yield curve shows no signs of mimicking the dot-com era's inversion pattern that preceded the crash. Unlike the sharp compression seen before 2000, the current spread remains stable and shows no tendency to narrow. Caveat: yield curve behavior depends heavily on Federal Reserve policy, which operates under completely different frameworks now than in 2000."
+    "hash": "acca7a095009",
+    "text": "The yield curve shows no sign of mimicking the dot-com era's dramatic inversion pattern. While both periods started from similar economic conditions, today's flat curve remains stubbornly distant from the stress levels that preceded the 2000 crash. Caveat: yield curve dynamics depend heavily on Federal Reserve policy, which operates under entirely different mandates and constraints than it did in 2000."
   }
 }
