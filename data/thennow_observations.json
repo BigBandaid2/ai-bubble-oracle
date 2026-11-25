@@ -28,8 +28,8 @@
     "text": "AI concentration is rising like dot-com did, but only about a third as intense so far. If the pattern holds and time compresses slightly, the market could peak in mid-2027.\n\nCaveat: concentration dynamics differ fundamentally between sectors, so trajectory matching may not persist."
   },
   "monetary": {
-    "hash": "cd0600c8b90e",
-    "text": "AI sentiment and monetary conditions are significantly cooler than dot-com's frenzied peak, suggesting the analogy breaks down here. This metric doesn't support a near-term bubble conclusion. Caveat: sentiment measures are subjective and may not capture hidden leverage or irrational deployment of capital in private markets."
+    "hash": "63e91414272b",
+    "text": "Monetary and sentiment conditions today show nothing like the frenzied speculation of the dot-com era at its peak. This suggests the analogy breaks down on fundamentals, though measuring \"sentiment\" across different eras remains genuinely difficult."
   },
   "nasdaq": {
     "hash": "dc875a7497ef",
@@ -40,8 +40,8 @@
     "text": "AI valuations are climbing steeply but have not yet matched dot-com's frothiest phase. The analogy suggests room for further gains before any potential peak. Caveat: past price patterns do not determine future ones, especially across different technologies and market structures."
   },
   "semis": {
-    "hash": "a8a3115c57f5",
-    "text": "Semiconductor production lacks a clear peak phase in the dot-com era, making this metric unsuitable for drawing parallels. Skeptics should remember that chip demand has structural drivers today that didn't exist then, potentially invalidating any historical comparison."
+    "hash": "2634f19a4ef9",
+    "text": "Semiconductor production lacks the characteristic boom-and-bust pattern of the dot-com era, showing steady growth instead. This suggests the chip industry's fundamentals differ fundamentally from speculative tech stocks, making historical comparison unreliable here.\n\nCaveat: semiconductor demand is driven by real industrial needs across multiple sectors, not investor enthusiasm alone."
   },
   "sentiment": {
     "hash": "2d632b2254d0",
