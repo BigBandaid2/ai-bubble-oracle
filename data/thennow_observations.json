@@ -8,16 +8,16 @@
     "text": "The market cap to GDP ratio shows AI valuations rising steeply but still well below dot-com peak intensity, fitting the acceleration phase before the 2000 peak. The analogy suggests similar euphoria could build over the next few years. Caveat: this metric doesn't capture whether AI's underlying productivity gains are more real than dot-com's were."
   },
   "capex": {
-    "hash": "fc52dfd261e9",
-    "text": "AI infrastructure spending is rising steeply like dot-com capex did before 2000, though at 82% of peak intensity it hasn't yet matched the frenzied levels that preceded the crash. The main caveat: unlike dot-com, AI capex may reflect genuine long-term utility rather than speculative overcapacity."
+    "hash": "cfd3d2f81a96",
+    "text": "AI capex spending is rising steeply but hasn't yet matched dot-com excess, suggesting we're still in the acceleration phase of a potentially similar cycle. Caveat: infrastructure spending can sustain longer than valuations if returns materialize, breaking the analogy."
   },
   "ipo_froth": {
     "hash": "3f5cb77e657b",
     "text": "IPO enthusiasm shows similar early-stage dynamics to the dot-com boom, with first-day pops still modest relative to peak froth. The pattern suggests room for further euphoria before any potential reversal. Caveat: IPO metrics lag actual market peaks, so this analogy may understate how far sentiment has already advanced."
   },
   "it_invest": {
-    "hash": "89e6951c8a35",
-    "text": "IT investment share has not yet matched dot-com peak intensity, but the gap is closing fast. This metric alone cannot anchor the analogy since AI remains below the historical peak threshold. Caveat: investment flows can shift dramatically based on a few large decisions by institutional players."
+    "hash": "a87b883ec04e",
+    "text": "IT investment share has not yet matched dot-com peak intensity, so this metric resists the bubble analogy. The compressed timeline suggests AI could reach equivalent peak conditions around late 2026, but skeptics should note that IT spending patterns may fundamentally differ between eras."
   },
   "margin_debt": {
     "hash": "dc875a7497ef",
@@ -60,8 +60,8 @@
     "text": "Tech leadership sentiment has climbed 1.2x since ChatGPT but remains well below dot-com peaks, suggesting AI enthusiasm still has room to intensify if the pattern holds. The analogy places current conditions roughly 140 days before the dot-com peak, compressed in time. Caveat: sentiment metrics are subjective and AI's actual economic fundamentals differ substantially from late-90s internet stocks."
   },
   "tech_orders": {
-    "hash": "d402aa578385",
-    "text": "Equipment orders show AI adoption accelerating at a pace similar to dot-com in 1999, though at lower absolute intensity. The analogy suggests continued growth before any potential plateau. Caveat: equipment cycles depend heavily on capex plans that can shift suddenly with policy or rates."
+    "hash": "5ed4ca893a70",
+    "text": "Equipment orders show AI spending accelerating at a pace similar to the dot-com boom's approach to its peak. We're currently where dot-com was about nine months before crashing. The analogy assumes comparable market dynamics, but AI's underlying fundamentals and corporate discipline may differ substantially from the late 1990s."
   },
   "valuation": {
     "hash": "86554553736a",
